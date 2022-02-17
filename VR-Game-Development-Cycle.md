@@ -1,0 +1,40 @@
+# Phase 1 - Design
+
+- Create a concept
+  - Discover ways to "stack" primal urges while creating a _context_ and _objectives_
+    - Escape the Predator
+    - Get the Gold
+    - Hidden Superiority
+    - Exploration
+    - Uneasy Environment
+    - Escape the Prison
+    - Finding Community
+    - Kill the Bad Guy
+    - Secure the Partner
+    - Social Acceptance
+  - Find ways to "stack" video game comforting strategies to create _gameplay_
+    - **Mimicking Social Advancement**
+      - Growth of tribe
+      - Increase in titles
+      - Making first place in a team
+    - **Feelings of Community**
+      - Team-based Multiplayer
+      - PvE
+    - **Victory Simulation**
+      - Group wins over another group
+      - Defeating an opponent (or killing a zombie/bot)
+    - **Growth of power**
+      - Collection of land, gold or items that give an edge over others
+    - **Survival**
+      - Collect necessary items to survive
+      - build necessary shelter to survive
+    - **Escape Predator**
+      - Avoid death
+    - **Escape prison**
+      - Complete puzzles or other challenges to exit a dangerous out of control environment
+    - **Advance skills**
+      - Gain perks and skills that contribute to success, simulating personal growth
+    - **Creation**
+      - Simulate superiority from "guided" creativity
+    - **Exploration**
+      - That results in gaining power &| achieving another primal urge
