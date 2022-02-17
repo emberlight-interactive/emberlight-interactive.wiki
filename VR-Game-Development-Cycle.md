@@ -1,7 +1,7 @@
 # Phase 1 - Design
 
 - Create a concept
-  - Discover ways to "stack" primal urges while creating a _context_ and _objectives_
+  - Discover ways to "stack" [primal urges](https://github.com/emberlight-interactive/emberlight-interactive/wiki/Primal-Urges) while creating a _context_ and _objectives_
   - Find ways to "stack" video game comforting strategies to create _gameplay_
     - **Mimicking Social Advancement**
       - Growth of tribe
