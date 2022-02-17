@@ -1,3 +1,5 @@
-Welcome to the emberlight-interactive wiki!
+## Welcome to the emberlight-interactive wiki!
 
-[[processes|Processes]]
+### Get Started
+
+- [[Processes|Processes]]
