@@ -2,4 +2,4 @@
 
 ### Get Started
 
-- [[Processes|Processes]]
+- [[Processes | Processes]]
