@@ -1,4 +1,4 @@
-## Welcome to the emberlight-interactive wiki!
+Welcome to the emberlight-interactive wiki!
 
 ### Get Started
 
