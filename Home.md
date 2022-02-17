@@ -2,5 +2,4 @@
 
 ### Get Started
 
-- [Processes](./Processes/Processes.md)
-- [[VR Game Development Cycle|VR-Game-Development-Cycle]]
+- [Processes](https://github.com/emberlight-interactive/emberlight-interactive/wiki/Processes)
