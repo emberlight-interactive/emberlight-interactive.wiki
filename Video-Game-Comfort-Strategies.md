@@ -1,4 +1,3 @@
-# Video Game Comfort Strategies
 - **Mimicking Social Advancement**
   - Growth of tribe
   - Increase in titles
