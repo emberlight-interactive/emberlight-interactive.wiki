@@ -2,16 +2,6 @@
 
 - Create a concept
   - Discover ways to "stack" primal urges while creating a _context_ and _objectives_
-    - Escape the Predator
-    - Get the Gold
-    - Hidden Superiority
-    - Exploration
-    - Uneasy Environment
-    - Escape the Prison
-    - Finding Community
-    - Kill the Bad Guy
-    - Secure the Partner
-    - Social Acceptance
   - Find ways to "stack" video game comforting strategies to create _gameplay_
     - **Mimicking Social Advancement**
       - Growth of tribe
