@@ -2,5 +2,5 @@
 
 ### Get Started
 
-- [[ Processes ]]
+- [[Processes|Processes]]
 - [[VR Game Development Cycle|VR-Game-Development-Cycle]]
