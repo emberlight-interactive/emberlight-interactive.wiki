@@ -1,5 +1,5 @@
-[https://www.filamentgames.com/blog/pitfalls-rigidly-following-formalized-game-development-process/]
-[https://www.g2.com/articles/stages-of-game-development]
+https://www.filamentgames.com/blog/pitfalls-rigidly-following-formalized-game-development-process/
+https://www.g2.com/articles/stages-of-game-development
 
 # Phase 1 - Pre-Production
 
