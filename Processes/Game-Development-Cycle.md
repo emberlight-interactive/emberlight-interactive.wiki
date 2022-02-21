@@ -24,6 +24,9 @@ https://www.g2.com/articles/stages-of-game-development
 
 # Phase 2 - Production
 
+**Books**
+- The Advantage by Patrick Lencioni
+
 **Build Skeleton Game** :arrows_counterclockwise:
 
 - Feature Sprints (can be multiple)
@@ -46,6 +49,7 @@ After researching and redesigning we can use the blocked out levels and rudiment
   - Fix minor bugs
   - Optimize and Polish
 - Testing Sprint
+  - Run TDD tests
   - Playthrough game, identify issues, technical, fun, etc
   - Re-design, develop new ideas -> Update design document, re-prioritize
 
@@ -79,5 +83,13 @@ After researching and redesigning we can use the blocked out levels and rudiment
   - Screenshots should portray the selling points of the game
   - No text
 
+**Develop Written Marketing Material**
+- Short Description
+- Long Description
+- Host a privacy policy on company website
+
 # Phase 4 - Launch
 
+- Release to distributions channels, e.g. oculus store, app lab + sidequest, steam, own website
+- Social media marketing
+- Youtube video sponsorship
