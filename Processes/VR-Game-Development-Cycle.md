@@ -27,23 +27,34 @@ https://www.g2.com/articles/stages-of-game-development
 
 # Phase 2 - Production
 
-Build Game :arrows_counterclockwise:
+Build Skeleton Game :arrows_counterclockwise:
 
-- Feature Sprints * x
-  - Rush to build an entire skeleton of the game with core gameplay and fully blocked out levels etc from the game design document
+- Feature Sprints (can be multiple)
+  - Block out levels
+  - Create rudimentary gameplay systems
+
+- Hardening Sprint
+  - Fix major bugs that interrupt effective testing
+
+- Testing Sprint
+  - Playthrough game, identify issues, technical, fun, etc
+  - Re-design, develop new ideas -> Update design document, re-prioritize
+
+After researching and redesigning we can use the blocked out levels and rudimentary gameplay as a guide and starting point to begin work on the final game
+
+Build Final Game :arrows_counterclockwise:
+
+- Feature Sprints (can be multiple)
   - Develop tests for TDD
   - Build out features and levels
 
-- Hardening Sprint * 1
-  - Fix major bugs that interrupt effective testing
+- Hardening Sprint
   - Fix minor bugs
   - Optimize and Polish
 
-- Testing Sprint * 1
+- Testing Sprint
   - Playthrough game, identify issues, technical, fun, etc
   - Re-design, develop new ideas -> Update design document, re-prioritize
-  - Otherwise, if game functions as expected exit cycle
-
 
 # Phase 3 - Launch
 
