@@ -27,13 +27,7 @@ https://www.g2.com/articles/stages-of-game-development
 
 # Phase 2 - Production
 
-**Linear Steps**
-
-Build Prototype of entire game
-
-**Cyclic Steps**
-
-Each cycle can be applied to developers independently
+Build Game :arrows_counterclockwise:
 
 - Feature Sprints * x
   - Rush to build an entire skeleton of the game with core gameplay and fully blocked out levels etc from the game design document
@@ -47,12 +41,9 @@ Each cycle can be applied to developers independently
 
 - Testing Sprint * 1
   - Playthrough game, identify issues, technical, fun, etc
-  - Re-design, develop new ideas -> Update design document
+  - Re-design, develop new ideas -> Update design document, re-prioritize
   - Otherwise, if game functions as expected exit cycle
 
-Use knowledge of initial prototype to reassess budget and schedule and update stakeholders
-
-**Cyclic Steps**
 
 # Phase 3 - Launch
 
