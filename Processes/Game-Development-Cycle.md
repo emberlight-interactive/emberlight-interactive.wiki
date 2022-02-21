@@ -15,13 +15,11 @@ https://www.g2.com/articles/stages-of-game-development
 - Create a concept
   - Discover ways to "stack" [primal urges](https://github.com/emberlight-interactive/emberlight-interactive/wiki/Primal-Urges) while creating a _context_ and _objectives_
   - Find ways to "stack" [video game comforting strategies](Video-Game-Comfort-Strategies) to create _gameplay_
-
 - Create a "Design Document"
   - Game loops
   - Concept art
   - Menu loops
   - ...
-
 - Build team (compile reference of freelancers)
 - Hunt for assets / references to sources of assets
 
@@ -32,10 +30,8 @@ https://www.g2.com/articles/stages-of-game-development
 - Feature Sprints (can be multiple)
   - Block out levels
   - Create rudimentary gameplay systems
-
 - Hardening Sprint
   - Fix major bugs that interrupt effective testing
-
 - Testing Sprint
   - Playthrough game, identify issues, technical, fun, etc
   - Re-design, develop new ideas -> Update design document, re-prioritize
@@ -47,11 +43,9 @@ After researching and redesigning we can use the blocked out levels and rudiment
 - Feature Sprints (can be multiple)
   - Develop tests for TDD
   - Build out features and levels
-
 - Hardening Sprint
   - Fix minor bugs
   - Optimize and Polish
-
 - Testing Sprint
   - Playthrough game, identify issues, technical, fun, etc
   - Re-design, develop new ideas -> Update design document, re-prioritize
