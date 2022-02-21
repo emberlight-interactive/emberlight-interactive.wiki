@@ -27,7 +27,7 @@ https://www.g2.com/articles/stages-of-game-development
 
 # Phase 2 - Production
 
-Build Skeleton Game :arrows_counterclockwise:
+**Build Skeleton Game** :arrows_counterclockwise:
 
 - Feature Sprints (can be multiple)
   - Block out levels
@@ -42,7 +42,7 @@ Build Skeleton Game :arrows_counterclockwise:
 
 After researching and redesigning we can use the blocked out levels and rudimentary gameplay as a guide and starting point to begin work on the final game
 
-Build Final Game :arrows_counterclockwise:
+**Build Final Game** :arrows_counterclockwise:
 
 - Feature Sprints (can be multiple)
   - Develop tests for TDD
