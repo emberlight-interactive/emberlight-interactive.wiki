@@ -29,6 +29,8 @@ https://www.g2.com/articles/stages-of-game-development
 
 **Build Skeleton Game** :arrows_counterclockwise:
 
+Cycle works with these [ticket types](Ticket-Types)
+
 - Feature Sprints (can be multiple)
   - Block out levels
   - Create rudimentary gameplay systems
@@ -41,6 +43,8 @@ https://www.g2.com/articles/stages-of-game-development
 After researching and redesigning we can use the blocked out levels and rudimentary gameplay as a guide and starting point to begin work on the final game
 
 **Build Final Game** :arrows_counterclockwise:
+
+Cycle works with these [ticket types](Ticket-Types)
 
 - Feature Sprints (can be multiple)
   - Develop tests for TDD

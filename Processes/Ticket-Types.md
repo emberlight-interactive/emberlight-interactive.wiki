@@ -1,0 +1,23 @@
+Below are units of a game. They all come together into levels
+
+- Environment/Rooms (Oculus Linted/Performance Tested/Flying camera)
+  - Lighting
+  - Billboards
+  - Lens flares
+  - Decals
+  - Particles / Fog
+  - Audio Reverb
+  - Occlusion volumes
+  - Light probes
+  - Point sounds
+  - Ambient sounds
+  - Post processing volumes
+  - Blockers
+- Gameplay element (TTD Tested, Oculus Linted)
+- AI system (TTD Tested, Oculus Linted)
+- UI system (Post-TTD Tested, Oculus Linted)
+- Event Triggers (Post-TTD Tested, Oculus Linted)
+  - Trigger Boxes
+  - Triggered audio sources (dialogue / timed audio)
+  - Event triggers
+- Player Controller (TTD Tested, Oculus Linted)
