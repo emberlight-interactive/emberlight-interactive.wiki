@@ -12,6 +12,8 @@ https://www.g2.com/articles/stages-of-game-development
 - Identify platform + distribution channels
 - Decide Budget 
 - Create a concept
+  - Find the need (emerging emotional themes of the day, technologically / culturally created deficits)
+  - Build and stack themes
   - Discover ways to "stack" [primal urges](https://github.com/emberlight-interactive/emberlight-interactive/wiki/Primal-Urges) while creating a _context_ and _objectives_
   - Find ways to "stack" [video game comforting strategies](Video-Game-Comfort-Strategies) to create _gameplay_
 - Create a "Design Document"
