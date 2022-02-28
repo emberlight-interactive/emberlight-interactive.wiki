@@ -61,6 +61,9 @@ Cycle works with these [ticket types](Ticket-Types)
 
 # Phase 3 - Pre-Launch
 
+**Articles**
+- https://gamerseo.com/blog/video-game-marketing-companies-why-should-you-hire-one/
+
 **Collect Marketing Material**
 
 - Game Icon/Shortcut Icon (512x512px, 1:1, 32-bit PNG)
