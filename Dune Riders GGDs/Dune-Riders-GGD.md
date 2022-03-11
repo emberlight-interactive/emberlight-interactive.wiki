@@ -35,12 +35,12 @@ flowchart
   D --> A
   C --> E[Assault Outposts]
   E --> A
-  A -->|Player supplies enough gas| Z["Game Over (Last Minute of game)"]
-  A -->|Village out of fuel| F["Village Found Destroyed"]
-  F --> G[Load save from start of previous migration]
-  G --> B
+  A -->|Player supplies enough gas for migration| J[Village moves to new location]
+  J -->|Location is the ring| Z["Game Over (Last Minute of game)"]
+  J -->|Location is dead zone| B
+  I[Village no fuel, found destroyed] -->|Load save from start of previous migration| B
 
-  H[Player Dies] -->|Load last autosave| B
+  H[Player Dies / Out of fuel] -->|Load last autosave, 3 peaceful gas sucks or one battle ago| B
 ```
 
 **Drive**
