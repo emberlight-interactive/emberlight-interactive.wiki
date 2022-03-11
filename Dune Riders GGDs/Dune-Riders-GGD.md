@@ -27,13 +27,20 @@ Opening scene of earth from space showing tidally locked planet, female dialogue
 
 ```mermaid
 flowchart
-  A[Deposit Gas at village] --> B["Forage (Explore)"]
+  Y["Tutorial (First Minute after Menu)"] --> B["Forage (Explore)"]
+  A[Deposit Gas at village] --> B
   B --> A
   B --> C[Hire Mercenaries]
   C --> D[Battle Other Companies]
   D --> A
   C --> E[Assault Outposts]
   E --> A
+  A -->|Player supplies enough gas| Z["Game Over (Last Minute of game)"]
+  A -->|Village out of fuel| F["Village Found Destroyed"]
+  F --> G[Load save from start of previous migration]
+  G --> B
+
+  H[Player Dies] -->|Load last autosave| B
 ```
 
 **Drive**
@@ -54,7 +61,8 @@ flowchart
 
 **Deposit at village**
 - Greeted by villager
-- ...
+- Player honks to begin dialouge boxes
+- Slider appears to represent amount of gas to provide
 - When enough gas has been spent to move tribe it acts as a master save point for when the tribe dies. This is different from when the player dies
 - Increased tribe upkeep due to environment and reducing resources should hopefully provide incentive to migrate, bandit companies and outposts become harder and harder
 - [Later] Providing extra resources (scrap metal + precious metal) will result in an "investment" (increases in frequency of more powerful "tribally branded" surprise vehicles to convoy)
@@ -66,6 +74,9 @@ flowchart
   - Turret: Long Range slow, Medium Range medium, short range fast
   - [Later] Ram: Heavy (gas intensive)?, Medium, Light
 - Approaching mercenaries displays prompt showing precious metal cost and car stats
+  - Honk to start dialouge
+  - Thumbs up to hire
+  - Thumbs down to decline
 
 **Battle Other Companies**
 - Randomly generated groups crossing the player
@@ -74,6 +85,13 @@ flowchart
 - Cars have battle AI that allows them a primitive sense of strategy and aiming
   - Weakened cars attempt to create distance from the battle
   - AI depends on car configuration
+- Cars upon being destroyed release "suckable" resources
+- Cars can be rammed and damaged
+- Cars can be shot and damaged
+- Cars chasis need to be destroyed to "die"
+  - Gun can be damaged -> stops shooting
+  - Wheels can be damaged -> stops moving
+  - Armour can be damaged -> weakens by expose the chasis
 
 **Assault Outposts**
 - Procedurally generated throughout desert
@@ -88,7 +106,7 @@ Scrap Metal - Repairs + Upgrades (Later)
 
 ### Last Minute
 
-
+When gas is provided for the last migration to the ring the camera fades black and reappears in the city ring with all the villagers cheering the player and a girl running up to stand alongside smiling, a score count is shown in front of the player, this score then fades to "Created by Tristan mastrodicasa" and other credits. To exit the player can put their hand next to them indicating leaving with the person who ran up to them.
 
 ## Story
 
