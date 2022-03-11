@@ -13,7 +13,7 @@
 
 Obtain fuel to support your village's survival and migration to "the ring" (security). With your own an armed vehicle, explore an open world, find points of interest to gather fuel, precious metal and scrap metals. Hire mercenaries to expand your company. Hunt bandit parties and crime convoys for higher payouts of resources to support your objectives.
 
-## Gameplay
+## Gameplay Mechanics
 
 ### Victory Conditions
 
@@ -25,9 +25,16 @@ Opening scene of earth from space showing tidally locked planet, female dialogue
 
 ### Game Flow
 
-- Drive -> Forage -> Deposit at village
-- Drive -> Hire Mercenaries -> Battle Other Companies -> Deposit at village
-- Drive -> Hire Mercenaries -> Assault Outposts -> Deposit at village
+```mermaid
+flowchart
+  A[Deposit Gas at village] --> B["Forage (Explore)"]
+  B --> A
+  B --> C[Hire Mercenaries]
+  C --> D[Battle Other Companies]
+  D --> A
+  C --> E[Assault Outposts]
+  E --> A
+```
 
 **Drive**
 - b -> Accelerate
@@ -73,8 +80,20 @@ Opening scene of earth from space showing tidally locked planet, female dialogue
 - Can have a 4, 6 or 10 turret configuration
 - Upon destruction drops resources 
 
-Resources
+### Resource Types
 
 Gas - Fuel to continue driving, (later: can sell for upgrades)
 Precious Metal - Purchase new mercenaries
 Scrap Metal - Repairs + Upgrades (Later)
+
+### Last Minute
+
+
+
+## Story
+
+An event caused earth to gradually stop spinning and become tidally locked with the sun. This caused one side to be baking hot and the other side to freeze with only a habitable "ring" around the planet.
+
+The "dead zone" far from the ring became home to bands of scavengers and looters
+
+A tribe of people living in the dead zone far from the ring are encountering infastructure difficulties due to the environment and now need to evacuate to the ring. They need fuel to survive and get there and it is the players job to save them.
