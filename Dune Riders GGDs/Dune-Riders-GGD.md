@@ -100,9 +100,9 @@ flowchart
 
 ### Resource Types
 
-Gas - Fuel to continue driving, (later: can sell for upgrades)
-Precious Metal - Purchase new mercenaries
-Scrap Metal - Repairs + Upgrades (Later)
+- Gas - Fuel to continue driving, [later] Can sell for upgrades
+- Precious Metal - Purchase new mercenaries
+- Scrap Metal - Repairs + [Later] Upgrades
 
 ### Last Minute
 
