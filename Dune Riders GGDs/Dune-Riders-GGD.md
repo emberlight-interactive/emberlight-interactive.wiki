@@ -65,6 +65,8 @@ flowchart
 - y -> Shoot
 - x -> reload ? package weapon ? swap weapon type ?
 - Use wheel to steer
+- Press wheel to honk
+- Should be some seperation between the player and the windshield to allow for hand actions
 - Players moves around a procedurally generated desert
 - In vehicle should be stats on gas, scrap precious metal and their burn rate
 - In vehicle should be a map of the surrounding procedural area
