@@ -13,6 +13,22 @@
 
 Obtain fuel to support your village's survival and migration to "the ring" (security). With your own an armed vehicle, explore an open world, find points of interest to gather fuel, precious metal and scrap metals. Hire mercenaries to expand your company. Hunt bandit parties and crime convoys for higher payouts of resources to support your objectives.
 
+## Story
+
+An event caused earth to gradually stop spinning and become tidally locked with the sun. This caused one side to be baking hot and the other side to freeze with only a habitable "ring" around the planet.
+
+The "dead zone" far from the ring became home to bands of scavengers and looters
+
+A tribe of people living in the dead zone far from the ring are encountering infastructure difficulties due to the environment and now need to evacuate to the ring. They need fuel to survive and get there and it is the players job to save them.
+
+### Characters
+
+Parvati - "Relationship with player" motherly and helpful, takes care of the tribe, needs the player to help save her and the village by obtaining fuel
+
+### Theme
+
+The trials of fatherhood, the resposability of the man to provide for his tribe
+
 ## Gameplay Mechanics
 
 ### Victory Conditions
@@ -107,11 +123,3 @@ flowchart
 ### Last Minute
 
 When gas is provided for the last migration to the ring the camera fades black and reappears in the city ring with all the villagers cheering the player and a girl running up to stand alongside smiling, a score count is shown in front of the player, this score then fades to "Created by Tristan mastrodicasa" and other credits. To exit the player can put their hand next to them indicating leaving with the person who ran up to them.
-
-## Story
-
-An event caused earth to gradually stop spinning and become tidally locked with the sun. This caused one side to be baking hot and the other side to freeze with only a habitable "ring" around the planet.
-
-The "dead zone" far from the ring became home to bands of scavengers and looters
-
-A tribe of people living in the dead zone far from the ring are encountering infastructure difficulties due to the environment and now need to evacuate to the ring. They need fuel to survive and get there and it is the players job to save them.
