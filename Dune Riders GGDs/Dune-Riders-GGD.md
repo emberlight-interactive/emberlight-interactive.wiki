@@ -64,10 +64,17 @@ flowchart
 - a -> break / reverse
 - y -> Shoot
 - x -> reload ? package weapon ? swap weapon type ?
+- Tap x -> Swap weapon, Hold x -> retract weapon system
+- Retracted weapon system allows the player to travel faster
+- Weapon types include
+  - Short range "gun"
+  - Medium range triple burst missiles
+  - Long range artillery shell
 - Use wheel to steer
 - Press wheel to honk
 - Should be some seperation between the player and the windshield to allow for hand actions
 - Players moves around a procedurally generated desert
+- "Radio" that allows parvati to talk to you
 - In vehicle should be stats on gas, scrap precious metal and their burn rate
 - In vehicle should be a map of the surrounding procedural area
 - [Later] Patches of mud that allow for skidding
