@@ -72,7 +72,7 @@ flowchart
   - Long range artillery shell
 - Use wheel to steer
 - Press wheel to honk
-- Should be some seperation between the player and the windshield to allow for hand actions
+- Should be some separation between the player and the windshield to allow for hand actions
 - Players moves around a procedurally generated desert
 - "Radio" that allows parvati to talk to you
 - In vehicle should be stats on gas, scrap precious metal and their burn rate
@@ -86,7 +86,7 @@ flowchart
 
 **Deposit at village**
 - Greeted by villager
-- Player honks to begin dialouge boxes
+- Player honks to begin dialogue boxes
 - Slider appears to represent amount of gas to provide
 - When enough gas has been spent to move tribe it acts as a master save point for when the tribe dies. This is different from when the player dies
 - Increased tribe upkeep due to environment and reducing resources should hopefully provide incentive to migrate, bandit companies and outposts become harder and harder
@@ -99,7 +99,7 @@ flowchart
   - Turret: Long Range slow, Medium Range medium, short range fast
   - [Later] Ram: Heavy (gas intensive)?, Medium, Light
 - Approaching mercenaries displays prompt showing precious metal cost and car stats
-  - Honk to start dialouge
+  - Honk to start dialogue
   - Thumbs up to hire
   - Thumbs down to decline
 
@@ -113,10 +113,10 @@ flowchart
 - Cars upon being destroyed release "suckable" resources
 - Cars can be rammed and damaged
 - Cars can be shot and damaged
-- Cars chasis need to be destroyed to "die"
+- Cars chassis need to be destroyed to "die"
   - Gun can be damaged -> stops shooting
   - Wheels can be damaged -> stops moving
-  - Armour can be damaged -> weakens by expose the chasis
+  - Armour can be damaged -> weakens by expose the chassis
 
 **Assault Outposts**
 - Procedurally generated throughout desert
@@ -131,4 +131,4 @@ flowchart
 
 ### Last Minute
 
-When gas is provided for the last migration to the ring the camera fades black and reappears in the city ring with all the villagers cheering the player and a girl running up to stand alongside smiling, a score count is shown in front of the player, this score then fades to "Created by Tristan mastrodicasa" and other credits. To exit the player can put their hand next to them indicating leaving with the person who ran up to them.
+When gas is provided for the last migration to the ring the camera fades black and reappears in the city ring with all the villagers cheering the player and a girl running up to stand alongside smiling, a score count is shown in front of the player, this score then fades to "Created by Tristan Mastrodicasa" and other credits. To exit the player can put their hand next to them indicating leaving with the person who ran up to them.
