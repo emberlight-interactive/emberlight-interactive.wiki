@@ -1,14 +1,10 @@
 ## The Primal Urge Framework
 
-
-
 * The primal urge framework is designed to engage the audience for hours while the emotional framework works in the background
 * The primal urge framework is all about working on common human desires that are always at the mercy of being satisfied
 * To increase the engagement of an audience, it is best to try to stack multiple different primal urges and increase the viewers need for it to be satisfied
 
-
 ### Primal Urges
-
 
 #### Escape the Predator
 
@@ -16,18 +12,13 @@ Humans, like all animals, want to survive. In a hostile environment, we have an 
 
 _Keys to Build Urge_
 
-
-
 * Make the predator as scary and ominous as possible
 * Make the environment as closed and unfamiliar as possible
 
 _Keys to Satisfying Urge_
 
-
-
 * Defeat the Predator
 * Escape the Environment
-
 
 #### Get the Gold
 
@@ -35,18 +26,13 @@ Humans are always in pursuit of something. This may be fame, money, or love. We 
 
 _Keys to Build Urge_
 
-
-
 * Increase the need of the pursuer
 * Increase the value of the pursuit
 
 _Keys to Satisfying Urge_
 
-
-
 * Get the gold
 * Gold gets you
-
 
 #### Hidden Superiority
 
@@ -54,17 +40,12 @@ Humans are constantly convincing themselves that they are better than others. Al
 
 _Keys to Build Urge_
 
-
-
 * Create a relatable character
 * Give them an exclusive opportunity for special powers
 
 _Keys to Satisfy Urge_
 
-
-
 * Explore the different ways they can exploit the special power over others
-
 
 #### Exploration
 
@@ -72,16 +53,11 @@ Curiosity has helped humans innovate themselves to better and better lives. When
 
 _Keys to Build Urge_
 
-
-
 * Introduce the viewers to a grandiose and fantastic world
 
 _Keys to Satisfy Urge_
 
-
-
 * Educate the viewer on how the world works
-
 
 #### Uneasy Environment
 
@@ -89,14 +65,10 @@ When placed in an alien environment we have a need to understand where we are. A
 
 _Keys to Build Urge_
 
-
-
 * Introduce the audience to a radically new environment
 * Insinuate what dangers may exist by describing multiple “rules to survive”
 
 _Keys to Satisfy Urge_
-
-
 
 * Uncover the secrets of the environment
 * Have a way to combat or destroy the dangers
@@ -108,15 +80,11 @@ Humans have an instinctive need to assert control over everything. If we are in 
 
 _Keys to Build Urge_
 
-
-
 * Establish an environment where we cannot leave without overcoming a barrier
 * Emphasis the lack of control we have in this place
 * Put the audience through negative experiences while in this trapped place
 
 _Keys to Satisfy Urge_
-
-
 
 * Escape the environment
 
@@ -127,17 +95,12 @@ Living with others has historically increased our chance of survival. When alone
 
 _Keys to Build Urge_
 
-
-
 * Create a sense of loneliness
 * Invoke the negative emotions associated with isolation
 
 _Keys to Satisfy Urge_
 
-
-
 * Join a community
-
 
 #### Kill the Bad Guy
 
@@ -145,18 +108,13 @@ Every human must be able to kill what threatens their survival. We become hostil
 
 _Keys to Build Urge_
 
-
-
 * Give the antagonist a motive to prevent the satisfaction of a primal urge the audience has been conditioned to desire
 * Make the antagonist highly unlikable
 
 _Keys to Satisfy Urge_
 
-
-
 * Kill the antagonist
 * Destroy the antagonist’s spirit
-
 
 #### Secure the Partner
 
@@ -164,18 +122,13 @@ A mix of getting the gold and finding community. A partner gives life color. We 
 
 _Keys to Build Urge_
 
-
-
 * Show that the protagonist needs something that can only be satisfied by a partner
 * Show that the potential partner has what the partner needs and more
 * Create a barrier between the two individuals
 
 _Keys to Satisfy Urge_
 
-
-
 * Allow for both individuals to be together
-
 
 #### Social Acceptance
 
@@ -183,16 +136,12 @@ Rejection from the tribe typically meant death. If we are at the bottom of the s
 
 _Keys to Build Urge_
 
-
-
 * Show indicators of the protagonist’s low status that can be relatable by the audience
 * Show the consequences of low status
 * Show the benefits of social acceptance
 * Show an opportunity to achieve social acceptance (if you desire the audience to want something)
 
 _Keys to Satisfy Urge_
-
-
 
 * Achieve or capture opportunity to increase status
 * Show indicators of the protagonists new high status
