@@ -1,5 +1,3 @@
-# Oculus Store Marketing and Legal Checklist
-
 ## Marketing
 
 - Short Description (sum up appeals)

@@ -1,5 +1,3 @@
-# Video Game Checklist
-
 - Splash Screen and Starting Icon
 - Starting Menu
 - Save System / Data Persistence
