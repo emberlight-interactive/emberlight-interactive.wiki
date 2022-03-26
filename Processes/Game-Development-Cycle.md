@@ -29,34 +29,26 @@ https://www.g2.com/articles/stages-of-game-development
 **Books**
 - The Advantage by Patrick Lencioni
 
-**Build Skeleton Game** :arrows_counterclockwise:
+**Project Cycle** :arrows_counterclockwise:
 
-Cycle works with these [ticket types](Ticket-Types)
-
-- Feature Sprints (can be multiple)
-  - Block out levels
-  - Create rudimentary gameplay systems
-- Hardening Sprint
-  - Fix major bugs that interrupt effective testing
-- Testing Sprint
-  - Playthrough game, identify issues, technical, fun, etc
-  - Re-design, develop new ideas -> Update design document, re-prioritize
-
-After researching and redesigning we can use the blocked out levels and rudimentary gameplay as a guide and starting point to begin work on the final game
-
-**Build Final Game** :arrows_counterclockwise:
-
-Cycle works with these [ticket types](Ticket-Types)
-
-- Feature Sprints (can be multiple)
+- Management Work
+  - Build out [tickets](Ticket-Types)
+    - [Refer to this checklist](Video-Game-Checklist) to keep in mind work needed to be completed
+    - Line up tickets with a high priority + that deal with risk first
+  - Assign tickets to team members
+- Feature Work
+  - Work on answering risks with design
+    - Block out levels
+    - Create rudimentary gameplay systems
   - Develop tests for TDD
   - Build out features and levels
-- Hardening Sprint
+- Polishing Work
+  - Fix major bugs that interrupt effective testing
   - Fix minor bugs
   - Optimize and Polish
-- Testing Sprint
-  - Run TDD tests
-  - Playthrough game, identify issues, technical, fun, etc
+- QA and Testing Work
+  - Ensure TDD tests pass
+  - Playthrough game, identify new risks relating to technology, fun ... etc
   - Re-design, develop new ideas -> Update design document, re-prioritize
 
 # Phase 3 - Pre-Launch

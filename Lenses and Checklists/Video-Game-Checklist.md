@@ -1,7 +1,14 @@
 - Splash Screen and Starting Icon
+- Modifying project wide settings for target platform / adding system for game settings
+- Integration with target platform's achievement system
 - Starting Menu
+- Pause menu
+  - Allow easy exit option
 - Save System / Data Persistence
 - Tutorial
 - Main Game Loop
 - Ending Cinematic
 - Credits
+- Analytic systems
+
+- Check app lab requirements
