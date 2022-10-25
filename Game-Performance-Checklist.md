@@ -9,3 +9,4 @@ Run through these checklists for performance gains
 - https://docs.unity3d.com/Manual/MecanimPeformanceandOptimization.html
 - https://docs.unity3d.com/Manual/shader-Performance.html
 - https://docs.unity3d.com/Manual/performance-garbage-collection-best-practices.html
+- https://unity.com/how-to/unity-ui-optimization-tips
