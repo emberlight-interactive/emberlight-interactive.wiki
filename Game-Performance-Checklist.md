@@ -1,6 +1,7 @@
 Run through these checklists for performance gains
 
 ### Oculus Quest 2 Specific
+- https://developer.oculus.com/documentation/unity/unity-conf-settings/#build-settings
 - https://developer.oculus.com/documentation/unity/unity-best-practices-intro/
 
 ### Unity Specific
