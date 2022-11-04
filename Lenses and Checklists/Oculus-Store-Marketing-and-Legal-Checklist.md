@@ -28,6 +28,8 @@
   - Screenshots should portray the selling points of the game
   - No text
 
+---
+
 - https://developer.oculus.com/resources/asset-guidelines/
 
 ## Tips
