@@ -28,5 +28,8 @@
   - Screenshots should portray the selling points of the game
   - No text
 
+## Tips
+- https://developer.oculus.com/resources/vr-marketing-best-practices/
+
 ## Legal
 - Host a privacy policy on company website
